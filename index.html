@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apollo.io Overview</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-row">
+        <div class="brand">
+            <img src="./logo.png" alt="Apollo.io logo" class="logo" />
+          <div>
+            <h1>Apollo.io</h1>
+            <p class="subtitle">A simple explainer site: what it is, how teams use it, and why it matters.</p>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <button id="themeBtn" class="btn" type="button" aria-pressed="false">
+            Toggle theme
+          </button>
+          <a class="btn btn-outline" href="#contact">Jump to form</a>
+        </div>
+      </div>
+
+      <nav class="nav container" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#overview">Overview</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#comparison">Comparison</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main" class="container">
+      <section id="overview" class="card">
+        <h2>Overview</h2>
+        <p>
+          Apollo.io is a platform teams use to find potential customers, research accounts, and manage outbound
+          outreach. The goal is to help sales and growth teams move from “who should we contact?” to
+          “how do we run a consistent outreach process?” with less manual work.
+        </p>
+        <p>
+          In practice, people use Apollo to build lead lists, enrich contact details, and coordinate sequences
+          that keep follow-up consistent. That matters because the hard part of outbound is rarely writing
+          one email, it is executing a repeatable system without dropping leads.
+        </p>
+        <p>
+          This website is a quick, static summary for class. It includes sections, links, a table, a form, and a
+          small JavaScript interaction that fits the topic.
+        </p>
+
+        <p class="links">
+          Helpful links:
+          <a href="https://www.apollo.io/" target="_blank" rel="noreferrer">Apollo.io homepage</a>,
+          <a href="https://www.apollo.io/pricing" target="_blank" rel="noreferrer">Pricing</a>,
+          <a href="#comparison">jump to the comparison table</a>.
+        </p>
+      </section>
+
+      <section id="features" class="card">
+        <h2>Common features</h2>
+        <div class="flex-two">
+          <div>
+            <h3>What teams typically do</h3>
+            <ul>
+              <li>Build a targeted prospect list (industry, role, geography)</li>
+              <li>Enrich contacts with emails and basic firm details</li>
+              <li>Run outbound sequences with consistent follow-up</li>
+              <li>Track replies and iterate on messaging</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Why it helps</h3>
+            <ol>
+              <li>Reduces time spent on manual research</li>
+              <li>Keeps outreach organized and repeatable</li>
+              <li>Helps teams test messaging faster</li>
+              <li>Creates clearer pipeline visibility</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section id="comparison" class="card">
+        <h2>Quick comparison table</h2>
+        <p>
+          There are lots of tools in the sales stack. Here is a simple table comparing Apollo to a CRM and a
+          marketing automation tool. This is not a ranking, just a “what problem does each solve?”
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <caption>How different tools are commonly used</caption>
+            <thead>
+              <tr>
+                <th scope="col">Tool type</th>
+                <th scope="col">Primary job</th>
+                <th scope="col">Example outputs</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Prospecting + outreach platform</td>
+                <td>Find leads and run outbound sequences</td>
+                <td>Lead lists, sequences, reply tracking</td>
+              </tr>
+              <tr>
+                <td>CRM</td>
+                <td>System of record for pipeline</td>
+                <td>Deals, stages, activities, forecasting</td>
+              </tr>
+              <tr>
+                <td>Marketing automation</td>
+                <td>Nurture inbound demand at scale</td>
+                <td>Email campaigns, lead scoring, forms</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="faq" class="card">
+        <h2>FAQ (interactive)</h2>
+        <p>
+          Click the button to show or hide a short FAQ. This interaction is handled in an external
+          <code>script.js</code> file (no inline onclick).
+        </p>
+
+        <button id="faqBtn" class="btn" type="button" aria-expanded="false" aria-controls="faqPanel">
+          Show FAQ
+        </button>
+
+        <div id="faqPanel" class="faq hidden">
+          <h3>FAQ</h3>
+          <p><strong>Is Apollo a CRM?</strong> Not exactly. Many teams connect it to a CRM but use it mainly for prospecting and outbound.</p>
+          <p><strong>What makes outbound hard?</strong> Consistency. Following up the right way, at the right time, without losing track.</p>
+          <p><strong>What is the best “first step”?</strong> Pick a niche audience, write a simple message, and measure replies so you can iterate.</p>
+        </div>
+      </section>
+
+      <section id="contact" class="card">
+        <h2>Contact form</h2>
+        <p>
+          This is a simple form for the assignment. It doesn’t need to submit anywhere to earn credit, but it
+          demonstrates labels, inputs, and a submit button.
+        </p>
+
+        <form class="form" action="#" method="post">
+          <div class="form-row">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+          </div>
+
+          <div class="form-row">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@wustl.edu" required />
+          </div>
+
+          <div class="form-row">
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic">
+              <option value="general">General question</option>
+              <option value="sales">Sales workflow</option>
+              <option value="data">Data quality</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Write your message..."></textarea>
+          </div>
+
+          <button class="btn" type="submit">Submit</button>
+          <p class="form-note">Submitting won’t send anything, it just demonstrates form structure.</p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Website #1 for CSE 2004. Topic: Apollo.io.</p>
+        <p>
+          Back to <a href="#overview">top</a>.
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
